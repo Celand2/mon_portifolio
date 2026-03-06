@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio — Développeur Fullstack</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+       CURSEUR PERSONNALISÉ
+  ============================================================ -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <a href="#hero" class="nav-logo">
+                <span>CN</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">À propos</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#projects" class="nav-link">Projets</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Bouton hamburger (mobile) -->
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ============================================================
+         HERO
+    ============================================================ -->
+        <section class="section hero" id="hero">
+            <div class="hero-bg-grid"></div>
+            <div class="hero-content">
+                <p class="hero-label reveal">Disponible pour de nouveaux projets</p>
+
+                <h1 class="hero-name reveal">
+                    <!-- ✏️ Ton prénom -->
+                    <span class="hero-name-first">Celeus</span><br />
+                    <!-- ✏️ Ton nom -->
+                    <span class="hero-name-last">NDIKUMANA</span>
+                </h1>
+
+                <p class="hero-title reveal">
+                    <!-- ✏️ Ton titre -->
+                    Développeur Fullstack &amp; Architecte Web
+                </p>
+
+                <p class="hero-desc reveal">
+                    <!-- ✏️ Courte description -->
+                    Je conçois et développe des applications web performantes,
+                    du backend robuste aux interfaces soignées. Passionné par
+                    la qualité du code et l'expérience utilisateur.
+                </p>
+
+                <div class="hero-cta reveal">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-ghost">Me contacter</a>
+                </div>
+            </div>
+
+            <!-- Indicateur de scroll -->
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         À PROPOS
+    ============================================================ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">À propos</h2>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Texte -->
+                    <div class="about-text reveal">
+                        <p>
+                            <!-- ✏️ Ton histoire -->
+                            Développeur fullstack avec <strong>1 an d'expérience</strong>,
+                            je m'épanouis dans la création d'applications web modernes qui
+                            allient performance technique et design soigné.
+                        </p>
+                        <p>
+                            Mon approche : comprendre les besoins métier, proposer une
+                            architecture solide, et livrer un produit dont je suis fier.
+                            Je travaille aussi bien en autonomie qu'au sein d'équipes agiles.
+                        </p>
+                        <p>
+                            <!-- Passions / hobbies
+              En dehors du code, je contribue à des projets open-source,
+              je pratique la photographie urbaine et je suis passionné par
+              le design de systèmes.
+            </p> -->
+
+
+                        <ul class="about-facts">
+                            <li><span class="fact-label">Localisation</span><span
+                                    class="fact-value">bujumbura,burundi</span></li>
+                            <li><span class="fact-label">Expérience</span><span class="fact-value">1 an </span></li>
+                            <li><span class="fact-label">Disponibilité</span><span class="fact-value">Freelance &amp;
+                                    CDI</span></li>
+                            <li><span class="fact-label">Langues</span><span class="fact-value">Français, Anglais,
+                                    <br>kirundi,kiswahili</span>
+                            </li>
+                        </ul>
+
+                        <a href="#" class="btn btn-primary" download>
+                            Télécharger mon CV
+                        </a>
+                    </div>
+
+                    <!-- Photo / avatar -->
+                    <div class="about-photo reveal">
+                        <div class="photo-frame">
+
+                            <div class="photo-placeholder">
+                                <span><img src="hero.jpg" alt="photo"></span>
+                            </div>
+                            <div class="photo-deco"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         COMPÉTENCES
+    ============================================================ -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">Compétences</h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!--  Catégorie 1 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-card-icon">⚡</div>
+                        <h3 class="skill-card-title">Frontend</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <span class="skill-name">html</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="90"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">css</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="85"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">Tailwind CSS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="88"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="75"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!--  Catégorie 2 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-card-icon">🛠</div>
+                        <h3 class="skill-card-title">Backend</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <span class="skill-name">PHP</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="88"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">Laravel</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="75"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">Sql</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="80"></div>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <!--  Catégorie 3 -->
+                    <div class="skill-card reveal">
+                        <div class="skill-card-icon">🚀</div>
+                        <h3 class="skill-card-title">DevOps &amp; Outils</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <span class="skill-name">git</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="72"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">github</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="72"></div>
+                                </div>
+                            </li>
+                            <li class="skill-item">
+                                <span class="skill-name">figma</span>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-level="60"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         PROJETS
+    ============================================================ -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">Projets</h2>
+                </div>
+
+                <!-- Filtres -->
+                <div class="filter-bar reveal">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+
+                    <!-- Projet 1 -->
+                    <article class="project-card reveal" data-category="fullstack">
+                        <div class="project-visual">
+                             <!-- <img src="img/projet1.png" alt="...">  -->
+                                <div class="project-img-placeholder" style="--c: #1a2a4a">
+                                    <span>01</span>
+                                </div>
+                                <div class="project-overlay">
+                                    <a href="#" target="_blank" class="project-link">Voir le projet ↗</a>
+                                    <a href="#" target="_blank" class="project-link project-link-ghost">GitHub ↗</a>
+                                </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Fullstack</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <!-- <h3 class="project-title">SaaS Analytics Dashboard</h3>
+                            <p class="project-desc">
+                                Plateforme d'analyse en temps réel avec visualisations interactives,
+                                authentification OAuth et export de rapports PDF.
+                            </p>
+                            <ul class="project-tags">
+                                <li>Next.js</li>
+                                <li>Node.js</li>
+                                <li>PostgreSQL</li>
+                                <li>D3.js</li>
+                            </ul> -->
+                        </div> 
+                    </article>
+
+                    <!-- Projet 2 -->
+                    <article class="project-card reveal" data-category="frontend">
+                        <div class="project-visual">
+                            <div class="project-img-placeholder" style="--c: #2a1a3a">
+                                <span>02</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://celand2.github.io.sky25" target="_blank" class="project-link">Voir le projet ↗</a>
+                                <a href="#" target="_blank" class="project-link project-link-ghost">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Frontend</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3 class="project-title">fakestore</h3>
+                            <p class="project-desc">
+                                Application de e-commerce avec interface utilisateur réactive,
+                                animations fluides et intégration d'une API de produits.
+                            </p>
+                            <ul class="project-tags">
+                                <li>html</li>
+                                <li>tailwindcss</li>
+                                <li>javascript</li>
+
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!--  Projet 3 -->
+                    <article class="project-card reveal" data-category="backend">
+                        <div class="project-visual">
+                            <div class="project-img-placeholder" style="--c: #0e2a1a">
+                                <span>03</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" target="_blank" class="project-link">Voir le projet ↗</a>
+                                <a href="#" target="_blank" class="project-link project-link-ghost">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Backend</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <!-- <h3 class="project-title">API REST Microservices</h3>
+                            <p class="project-desc">
+                                Architecture microservices avec message broker, gestion des files
+                                d'attente, monitoring Grafana et déploiement Kubernetes.
+                            </p>
+                            <ul class="project-tags">
+                                <li>Node.js</li>
+                                <li>RabbitMQ</li>
+                                <li>Docker</li>
+                                <li>Grafana</li>
+                            </ul> -->
+                        </div>
+                    </article>
+
+                    <!--  Projet 4 -->
+                    <article class="project-card reveal" data-category="fullstack">
+                        <div class="project-visual">
+                            <div class="project-img-placeholder" style="--c: #2a1a0e">
+                                <span>04</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" target="_blank" class="project-link">Voir le projet ↗</a>
+                                <a href="#" target="_blank" class="project-link project-link-ghost">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-category">Fullstack</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <!-- <h3 class="project-title">E-commerce Headless</h3>
+                            <p class="project-desc">
+                                Boutique en ligne headless avec CMS, panier persistant,
+                                paiement Stripe et panel d'administration personnalisé.
+                            </p>
+                            <ul class="project-tags">
+                                <li>Next.js</li>
+                                <li>Strapi</li>
+                                <li>Stripe</li>
+                                <li>Redis</li>
+                            </ul> -->
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">Contact</h2>
+                </div>
+
+                <div class="contact-grid">
+
+                    <!-- Texte d'invitation -->
+                    <div class="contact-intro reveal">
+                        <h3 class="contact-heading">
+                            Travaillons<br />ensemble.
+                        </h3>
+                        <p>
+                            Vous avez un projet en tête ? Une question ?
+                            Je suis disponible pour des missions freelance,
+                            des collaborations ou simplement discuter tech.
+                        </p>
+
+                        <!-- Tes réseaux sociaux -->
+                        <ul class="contact-links">
+                            <li>
+                                <a href="mailto:jean@example.com" class="contact-social">
+                                    <span class="social-icon">✉</span>
+                                    celeusndikumana060@gmail.com
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/Celand2" target="_blank" class="contact-social">
+                                    <span class="social-icon">⌥</span>
+                                    github.
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://linkedin.com/in/celeus-ndikumana-94b0503a7" target="_blank"
+                                    class="contact-social">
+                                    <span class="social-icon">in</span>
+                                    linkedin
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/212625829040" target="_blank" class="contact-social">
+
+                                    <span class="social-icon"> wa</span>
+                                    discutez avec nous sur whatsapp
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Formulaire de contact -->
+                    <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/mvzwpdyb"
+                        methode="POST">
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" placeholder="Sujet du message" />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Envoyer le message
+                        </button>
+                        <p class="form-status" id="formStatus"></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">
+                <!-- ✏️ Ton nom -->
+                © <span id="year"></span> Celeus NDIKUMANA — Développeur Fullstack
+            </p>
+            <p class="footer-credit">Designé &amp; codé avec amour</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
